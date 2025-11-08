@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3D Flyer - Telegram WebApp</title>
+  <style>
+    body { margin:0; overflow:hidden; background:#88c; font-family:sans-serif; direction:rtl; }
+    #hud { position:fixed; z-index:10; top:10px; left:10px; color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.6); }
+    #btnEnd { position:fixed; bottom:10px; left:10px; z-index:10; padding:8px 12px; background:#fff3; border-radius:8px; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <div id="hud">النقاط: <span id="score">0</span></div>
+  <div id="btnEnd">انهِ اللعبة وارسِل النتيجة</div>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
